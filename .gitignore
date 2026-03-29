@@ -1,7 +1,11 @@
-# Environnement virtuel 
+# Environnement virtuel
 venv/
+.venv/
+
+# Variables d'environnement (NE JAMAIS COMMITER)
 .env
 .env.*
+!.env.example
 
 # Python cache
 __pycache__/
@@ -9,10 +13,10 @@ __pycache__/
 *.pyo
 *.pyd
 
-# Jupyter notebooks checkpoints 
-.ipynb_checkpoints
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
 
-# Données générées localement 
+# Données générées localement
 *.json
 !data/*.json
 
@@ -20,15 +24,14 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-# Logs ou dumps
-*.log
-
-# Dossiers de test ou temporaires
-tmp/
-tests/
-
-# Archivage
-*.zip
-
-# VS Code settings 
+# IDE
 .vscode/
+.idea/
+
+# Exports HTML de notebooks
+*.html
+
+# Fichiers compilés / binaires
+*.pyc
+*.so
+*.egg-info/
